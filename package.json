@@ -34,7 +34,7 @@
     "@kth/kth-node-web-common": "^10.0.0",
     "@kth/log": "^4.0.7",
     "@kth/monitor": "^4.3.2",
-    "@kth/session": "^3.1.0",
+    "@kth/session": "^3.1.1",
     "@kth/style": "^1.13.0",
     "cookie-parser": "^1.4.7",
     "dotenv": "^16.6.1",
