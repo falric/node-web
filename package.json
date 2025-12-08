@@ -29,7 +29,7 @@
     "@babel/runtime": "^7.28.4",
     "@kth/api-call": "^4.4.0",
     "@kth/appinsights": "^0.6.0",
-    "@kth/cortina-block": "^7.2.0",
+    "@kth/cortina-block": "^7.2.1",
     "@kth/kth-node-passport-oidc": "^5.3.0",
     "@kth/kth-node-web-common": "^10.0.0",
     "@kth/log": "^4.0.7",
